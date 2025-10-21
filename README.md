@@ -9,3 +9,4 @@ A modern, static e-commerce website for premium watch retailers featuring:
 • SEO-optimized semantic HTML
 
 Built with HTML5, CSS3, and vanilla JavaScript. Perfect for watch businesses looking for a fast, mobile-friendly online storefront.
+*Still working on it
