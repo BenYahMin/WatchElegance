@@ -1,2 +1,11 @@
-# WatchElegance
-WatchElegance - Premium Watch E-commerce Website  A modern, responsive e-commerce website for selling premium watches. Built with HTML5, CSS3, and JavaScript. Features product catalog, shopping cart, and mobile-friendly design. *Still working on it
+WatchElegance - Responsive Watch E-commerce Platform
+
+A modern, static e-commerce website for premium watch retailers featuring:
+• Responsive mobile-first design with modern CSS animations
+• Shopping cart with localStorage persistence
+• Product catalog with category organization
+• Contact and inquiry forms
+• M-Pesa payment integration structure
+• SEO-optimized semantic HTML
+
+Built with HTML5, CSS3, and vanilla JavaScript. Perfect for watch businesses looking for a fast, mobile-friendly online storefront.
